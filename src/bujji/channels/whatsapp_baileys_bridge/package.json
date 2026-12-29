@@ -8,10 +8,10 @@
     "start": "node dist/bridge.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "^7.3.0",
     "qrcode-terminal": "^0.12"
   },
   "devDependencies": {
-    "typescript": "^7.0"
+    "typescript": "^7.1"
   }
 }
